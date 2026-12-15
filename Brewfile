@@ -10,6 +10,8 @@ brew "node"
 brew "terminal-notifier"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Chat app
+cask "discord"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # Knowledge base that works on top of a local folder of plain text Markdown files

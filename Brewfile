@@ -10,6 +10,8 @@ brew "node"
 brew "terminal-notifier"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
+# Voice + computer-use companion from Anthropic
+cask "claude-duet"
 # Chat app
 cask "discord"
 # Terminal emulator that uses platform-native UI and GPU acceleration

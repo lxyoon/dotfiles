@@ -8,6 +8,10 @@ My macOS setup (zsh + Homebrew).
 | `zsh/.zprofile` | `~/.zprofile` |
 | `git/.gitconfig` | `~/.gitconfig` |
 | `Brewfile` | apps & CLI tools installed by `brew bundle` |
+| `agents/AGENTS.md` | `~/.claude/CLAUDE.md` and `~/.codex/AGENTS.md` (same rules for both agents) |
+| `git/hooks/pre-commit` | global gitleaks secret check (via `core.hooksPath`) |
+| `ghostty/config` | `~/.config/ghostty/config` |
+| `macos/` | `defaults.sh` (Mac tweaks) and `undo-defaults.sh` |
 
 ## Install
 

@@ -14,6 +14,9 @@ link() {
 link zsh/.zshrc    .zshrc
 link zsh/.zprofile .zprofile
 link git/.gitconfig .gitconfig
+link ghostty/config .config/ghostty/config
+link agents/AGENTS.md .claude/CLAUDE.md
+link agents/AGENTS.md .codex/AGENTS.md
 
 if ! command -v brew >/dev/null; then
   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"

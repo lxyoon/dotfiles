@@ -1,0 +1,10 @@
+#!/bin/sh
+# Global pre-commit (core.hooksPath): block commits that contain secrets,
+# then run the repo's own pre-commit hook if it has one.
+if command -v gitleaks >/dev/null 2>&1; then
+  gitleaks git --pre-commit --staged --redact --no-banner --log-level warn || {
+    echo "gitleaks: possible secret in staged changes. Remove it (use .env, which is gitignored)." >&2; exit 1; }
+fi
+repo_hook="$(git rev-parse --git-common-dir)/hooks/pre-commit"
+[ -x "$repo_hook" ] && exec "$repo_hook" "$@"
+exit 0
